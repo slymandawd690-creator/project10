@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محاكي العلوم</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <!-- أيقونات Font Awesome -->
+  
+</head>
+<body>
+  <!-- رأس الصفحة -->
+  <header>
+    <!-- شعار محاكي العلوم محذوف -->
+    <nav>
+      <div class="d-flex flex-row gap-3 align-items-center justify-content-center">
+        <a href="index.html" class="nav-link text-white active">الرئيسية</a>
+        <a href="physics.html" class="nav-link text-white">فيزياء</a>
+        <a href="chemistry.html" class="nav-link text-white">كيمياء</a>
+        <a href="experiments.html" class="nav-link text-white">تجارب</a>
+        <a href="contact.html" class="nav-link text-white">تواصل معنا</a>
+        <a href="#" class="nav-link text-white" data-bs-toggle="modal" data-bs-target="#authModal">
+  تسجيل الدخول
+</a>
+
+  </header>
+  <!-- زر تسجيل الدخول في القائمة -->
+<a href="#" class="nav-link text-white" data-bs-toggle="modal" data-bs-target="#authModal">
+  تسجيل الدخول
+</a>
+  <!-- القسم الرئيسي -->
+  <main>
+    <!-- أزرار تجربة Toast وModal -->
+    <div class="mb-4 text-center">
+      <button class="btn btn-primary me-2" id="showToastBtn"><i class="fa-solid fa-bell"></i> عرض إشعار (Toast)</button>
+      <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#mainModal"><i class="fa-solid fa-window-restore"></i> عرض نافذة (Modal)</button>
+    </div>
+    <section class="hero text-center mb-4">
+      <h1>مرحباً بك في محاكي العلوم</h1>
+      <p class="lead">محاكي العلوم هو منصة تعليمية تفاعلية تهدف إلى تبسيط مفاهيم الفيزياء والكيمياء من خلال التجارب والمحاكاة العملية.<br>
+      استكشف قوانين الطبيعة، وجرّب التفاعلات الكيميائية، وتعلم بطريقة ممتعة وعملية!</p>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-8">
+          <div class="alert alert-info" role="alert">
+            <i class="fa-solid fa-lightbulb"></i> الموقع مناسب للطلاب والمعلمين ويحتوي على تجارب تفاعلية، شروحات مبسطة، وأدوات تعليمية حديثة.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط صور متحرك (carousel) -->
+    <div id="mainCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+      <style>
+        /* تخصيص لون شريط تنقل الكاروسيل */
+        #mainCarousel .carousel-control-prev,
+        #mainCarousel .carousel-control-next {
+          opacity: 0;
+          transition: opacity 0.3s;
+        }
+        #mainCarousel:hover .carousel-control-prev,
+        #mainCarousel:hover .carousel-control-next {
+          opacity: 1;
+        }
+        #mainCarousel .carousel-control-prev-icon,
+        #mainCarousel .carousel-control-next-icon {
+          background-color: #0d6efd; /* أزرق Bootstrap */
+          border-radius: 50%;
+          border: 2px solid #fff;
+        }
+      </style>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/AP-Science-Lab-and-Protocols-Physics.webp" class="d-block w-100 rounded shadow border border-3 border-primary" alt="فيزياء" style="max-height:320px;object-fit:cover;max-width:700px;margin:auto;">
+          <div class="carousel-caption d-none d-md-block">
+            <div style="background:rgba(255,255,255,0.85);border-radius:8px;padding:8px;display:inline-block;">
+              <h5 class="text-dark">تجارب فيزيائية</h5>
+              <p class="text-dark">تعلم قوانين الحركة والجاذبية.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/OIP.webp" class="d-block w-100 rounded shadow border border-3 border-success" alt="كيمياء" style="max-height:320px;object-fit:cover;max-width:700px;margin:auto;">
+          <div class="carousel-caption d-none d-md-block">
+            <div style="background:rgba(255,255,255,0.85);border-radius:8px;padding:8px;display:inline-block;">
+              <h5 class="text-dark">تفاعلات كيميائية</h5>
+              <p class="text-dark">شاهد تفاعلات مبسطة وآمنة.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/pngtree-science-experiment-png-image_2403578.jpg" class="d-block w-100 rounded shadow border border-3 border-warning" alt="تجارب" style="max-height:320px;object-fit:cover;max-width:700px;margin:auto;">
+          <div class="carousel-caption d-none d-md-block">
+            <div style="background:rgba(255,255,255,0.85);border-radius:8px;padding:8px;display:inline-block;">
+              <h5 class="text-dark">تجارب تفاعلية</h5>
+              <p class="text-dark">جرب بنفسك عبر محاكاة تفاعلية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">السابق</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">التالي</span>
+      </button>
+    </div>
+
+    <section class="container mb-5">
+  <div style="display: flex; gap: 24px; justify-content: center; flex-wrap: nowrap;">
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="images/OIP(4).webp" class="card-img-top rounded shadow border border-2 border-primary" alt="فيزياء" style="max-height:220px;object-fit:cover;">
+            <div class="card-body">
+              <h2 class="card-title text-dark">فيزياء</h2>
+              <p class="card-text text-dark">تجارب تفاعلية تشرح قوانين الحركة، الجاذبية، الطاقة، والمزيد من مفاهيم الفيزياء بطريقة مبسطة وعملية.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <a href="physics.html" class="btn btn-outline-primary btn-sm">استكشف الفيزياء</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="images/OIP (3).webp" class="card-img-top rounded shadow border border-2 border-success" alt="كيمياء" style="max-height:220px;object-fit:cover;">
+            <div class="card-body">
+              <h2 class="card-title text-dark">كيمياء</h2>
+              <p class="card-text text-dark">شاهد تفاعلات كيميائية حقيقية، وتعرف على العناصر والمركبات، وجرّب دمج المواد لتكوين مركبات جديدة.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <a href="chemistry.html" class="btn btn-outline-success btn-sm">استكشف الكيمياء</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <img src="images/R.jpg" class="card-img-top rounded shadow border border-2 border-warning" alt="تجارب" style="max-height:220px;object-fit:cover;">
+            <div class="card-body">
+              <h2 class="card-title text-dark">تجارب</h2>
+              <p class="card-text text-dark">جرب بنفسك عبر محاكاة تفاعلية، وشارك في أنشطة علمية ممتعة تناسب جميع الأعمار والمستويات.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <a href="experiments.html" class="btn btn-outline-warning btn-sm">جرب التجارب</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+<!-- زر تسجيل الدخول في القائمة -->
+<a href="#" class="nav-link text-white" data-bs-toggle="modal" data-bs-target="#authModal">
+  تسجيل الدخول
+</a>
+
+<!-- النافذة المنبثقة -->
+<div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <!-- تسجيل الدخول -->
+      <div class="card shadow-sm" id="loginCard">
+        <div class="card-header bg-primary text-white text-center">
+          <h1 class="h5 mb-0"><i class="fa-solid fa-user"></i> تسجيل الدخول</h1>
+        </div>
+        <div class="card-body">
+          <form id="loginForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="login-username" class="form-label">اسم المستخدم</label>
+              <input type="text" class="form-control" id="login-username" required minlength="3">
+              <div class="invalid-feedback">أدخل اسم مستخدم صالح (3 أحرف على الأقل).</div>
+            </div>
+            <div class="mb-3">
+              <label for="login-password" class="form-label">كلمة المرور</label>
+              <input type="password" class="form-control" id="login-password" required minlength="4">
+              <div class="invalid-feedback">كلمة المرور يجب أن تكون 4 أحرف على الأقل.</div>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+            <p class="mt-3 text-center">ليس لديك حساب؟
+              <button type="button" class="btn btn-link p-0" id="showRegister">إنشاء حساب</button>
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <!-- إنشاء حساب -->
+      <div class="card shadow-sm d-none" id="registerCard">
+        <div class="card-header bg-primary text-white text-center">
+          <h1 class="h5 mb-0"><i class="fa-solid fa-user-plus"></i> إنشاء حساب جديد</h1>
+        </div>
+        <div class="card-body">
+          <form id="registerForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="register-username" class="form-label">اسم المستخدم</label>
+              <input type="text" class="form-control" id="register-username" required minlength="3">
+              <div class="invalid-feedback">أدخل اسم مستخدم صالح (3 أحرف على الأقل).</div>
+            </div>
+            <div class="mb-3">
+              <label for="register-email" class="form-label">البريد الإلكتروني</label>
+              <input type="email" class="form-control" id="register-email" required>
+              <div class="invalid-feedback">أدخل بريد إلكتروني صحيح.</div>
+            </div>
+            <div class="mb-3">
+              <label for="register-password" class="form-label">كلمة المرور</label>
+              <input type="password" class="form-control" id="register-password" required minlength="4">
+              <div class="invalid-feedback">كلمة المرور يجب أن تكون 4 أحرف على الأقل.</div>
+            </div>
+            <div class="mb-3">
+              <label for="register-confirm-password" class="form-label">تأكيد كلمة المرور</label>
+              <input type="password" class="form-control" id="register-confirm-password" required minlength="4">
+              <div class="invalid-feedback">يجب أن تتطابق كلمة المرور مع التأكيد.</div>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">إنشاء الحساب</button>
+            <p class="mt-3 text-center">لديك حساب؟
+              <button type="button" class="btn btn-link p-0" id="showLogin">تسجيل الدخول</button>
+            </p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // التبديل بين تسجيل الدخول وإنشاء حساب
+  document.getElementById('showRegister').addEventListener('click', function() {
+    document.getElementById('loginCard').classList.add('d-none');
+    document.getElementById('registerCard').classList.remove('d-none');
+  });
+
+  document.getElementById('showLogin').addEventListener('click', function() {
+    document.getElementById('registerCard').classList.add('d-none');
+    document.getElementById('loginCard').classList.remove('d-none');
+  });
+
+  // التحقق من النماذج (Bootstrap validation + تأكيد كلمة المرور)
+  (() => {
+    'use strict';
+    const forms = document.querySelectorAll('.needs-validation');
+
+    Array.from(forms).forEach(form => {
+      form.addEventListener('submit', event => {
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          event.stopPropagation();
+        } else {
+          event.preventDefault();
+
+          // تحقق من كلمة المرور والتأكيد
+         
+            } 
+              document.getElementById("register-confirm-password").setCustomValidity("");
+            }
+         
+</script>
+
+  <!-- الفوتر -->
+    <footer class="bg-dark py-3 mt-5">
+      <div class="container d-flex justify-content-center align-items-center">
+        <p class="mb-0 text-white text-center w-100">© 2025 جميع الحقوق محفوظة | محاكي العلوم</p>
+      </div>
+    </footer>
+
+
+
+<!-- التوست -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+  <div id="mainToast" class="toast align-items-center text-bg-info border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body">
+        <i class="fa-solid fa-circle-info"></i> أهلاً وسهلاً بك في موقعي 
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="إغلاق"></button>
+    </div>
+  </div>
+</div>
+
+<!-- سكربت لتفعيل التوست عند الضغط -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const toastEl = document.getElementById('mainToast');
+    const toast = new bootstrap.Toast(toastEl, { delay: 3000 }); // مدة 3 ثواني
+
+    const btn = document.getElementById('showToastBtn');
+    btn.addEventListener('click', () => {
+      toast.show(); // عرض التوست عند الضغط على الزر
+    });
+  });
+</script>
+
+
+  <!-- Modal -->
+  <div class="modal fade" id="mainModal" tabindex="-1" aria-labelledby="mainModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="mainModalLabel"><i class="fa-solid fa-window-restore"></i> نافذة منبثقة (Modal)</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body">
+          
+          موقعنا هو محاكي علمي تفاعلي يتيح تجربة التفاعلات الكيميائية<br>
+          والفيزيائية بشكل واقعي وآمن، بهدف تبسيط المفاهيم العلمية للطلاب 
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+
+  
+  
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const loginCard = document.getElementById('loginCard');
+    const registerCard = document.getElementById('registerCard');
+    const modalElement = document.getElementById('authModal');
+    const modal = new bootstrap.Modal(modalElement);
+  });
+
+    // التبديل بين تسجيل الدخول وإنشاء حساب
+    document.getElementById('showRegister').addEventListener('click', () => {
+      loginCard.classList.add('d-none');
+      registerCard.classList.remove('d-none');
+    });
+
+    document.getElementById('showLogin').addEventListener('click', () => {
+      registerCard.classList.add('d-none');
+      loginCard.classList.remove('d-none');
+    });
+
+    // التحقق من النماذج وتحويل للصفحة الرئيسية
+    document.addEventListener("DOMContentLoaded", () => {
+  const forms = document.querySelectorAll('.needs-validation');
+
+  Array.from(forms).forEach(form => {
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      event.stopPropagation();
+
+      if (!form.checkValidity()) {
+        form.classList.add('was-validated');
+        return;
+      }
+
+      // تحقق من كلمة المرور عند التسجيل فقط
+      if (form.id === "registerForm") {
+        const pass = document.getElementById("register-password").value;
+        const confirm = document.getElementById("register-confirm-password").value;
+        if (pass !== confirm) {
+          document.getElementById("register-confirm-password").setCustomValidity("كلمة المرور غير متطابقة");
+          form.classList.add('was-validated');
+          return;
+        } else {
+          document.getElementById("register-confirm-password").setCustomValidity("");
+        }
+      }
+
+      // التحويل مباشرة للصفحة الرئيسية
+      window.location.href = "index.html";
+    }, false);
+  });
+});
+
+</script>
+
+<!-- تم حذف السكربت المكرر، السكربت الفعال موجود أعلى الصفحة -->
+</body>
+</html>

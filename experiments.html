@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التجارب</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="d-flex flex-row gap-3 align-items-center justify-content-center">
+        <a href="index.html" class="nav-link text-white">الرئيسية</a>
+        <a href="physics.html" class="nav-link text-white">فيزياء</a>
+        <a href="chemistry.html" class="nav-link text-white">كيمياء</a>
+        <a href="experiments.html" class="nav-link text-white active">تجارب</a>
+        <a href="contact.html" class="nav-link text-white">تواصل معنا</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container py-4">
+      <div class="text-center mb-4">
+        <h1 class="mb-3"><i class="fa-solid fa-flask text-success"></i> التجارب التفاعلية</h1>
+        <p class="lead">شاهد بعض التجارب العلمية المبسطة بالفيديو أو الصور.</p>
+      </div>
+
+      <div class="row justify-content-center mb-4">
+        <div class="col-md-8">
+          <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+              <i class="fa-solid fa-table"></i> جدول مقارنة بين المواد
+            </div>
+            <div class="card-body bg-light p-0">
+              <div class="table-responsive">
+                <table class="table table-bordered table-striped mb-0 text-center align-middle">
+                  <thead class="table-primary">
+                    <tr>
+                      <th>المادة</th>
+                      <th>الحالة الفيزيائية</th>
+                      <th>الكثافة (جم/سم³)</th>
+                      <th>ملاحظة</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>الماء</td>
+                      <td>سائل</td>
+                      <td>1.00</td>
+                      <td>يستخدم في معظم التجارب</td>
+                    </tr>
+                    <tr>
+                      <td>الهواء</td>
+                      <td>غاز</td>
+                      <td>0.0012</td>
+                      <td>وسط ناقل للصوت والحرارة</td>
+                    </tr>
+                    <tr>
+                      <td>الحديد</td>
+                      <td>صلب</td>
+                      <td>7.87</td>
+                      <td>معدن ثقيل ويستخدم في التجارب الميكانيكية</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="card shadow-sm mb-4">
+            <div class="card-header bg-primary text-white rounded-top">
+              <h2 class="h5 mb-0"><i class="fa-solid fa-arrow-down"></i> تجربة سقوط الأجسام</h2>
+            </div>
+            <div class="card-body bg-light text-center">
+              <video controls class="w-100 rounded">
+                <source src="video/تجربة_علمية_في_أكبر_غرفة_تفريغ_للهواء_في_العالم_تثبت_نظرية_جاليليو(480p).mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mb-4">
+        <div class="col-md-8 text-center">
+          <button id="showExpModal" class="btn btn-outline-info mb-3">معلومات عن تجربة السقوط الحر</button>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div class="modal fade" id="expModal" tabindex="-1" aria-labelledby="expModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="expModalLabel">معلومات تجربة السقوط الحر</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+            </div>
+            <div class="modal-body" id="expModalBody">
+              جاري التحميل...
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="bg-dark py-3 mt-5">
+    <div class="container d-flex justify-content-center align-items-center">
+      <p class="mb-0 text-white text-center w-100">© 2025 جميع الحقوق محفوظة | محاكي العلوم</p>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    $(document).ready(function() {
+      $('#showExpModal').on('click', function() {
+        $('#expModal').modal('show');
+
+        // Ajax request (مثال وهمي)
+        $.ajax({
+          url: 'https://jsonplaceholder.typicode.com/posts/2',
+          method: 'GET',
+          success: function(data) {
+            $('#expModalBody').html('<b>عنوان:</b> ' + data.title + '<br><b>محتوى:</b> ' + data.body);
+          },
+          error: function() {
+            $('#expModalBody').html('<span class="text-danger">حدث خطأ أثناء جلب المعلومات.</span>');
+          }
+        });
+      });
+
+      // إعادة النص الافتراضي عند إغلاق المودال
+      $('#expModal').on('hidden.bs.modal', function () {
+        $('#expModalBody').html('جاري التحميل...');
+      });
+    });
+  </script>
+</body>
+</html>

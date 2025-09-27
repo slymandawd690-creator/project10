@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تجارب الكيمياء</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <header>
+  <!-- شعار محاكي العلوم محذوف -->
+    <nav>
+      <div class="d-flex flex-row gap-3 align-items-center justify-content-center">
+        <a href="index.html" class="nav-link text-white">الرئيسية</a>
+        <a href="physics.html" class="nav-link text-white">فيزياء</a>
+        <a href="chemistry.html" class="nav-link text-white active">كيمياء</a>
+        <a href="experiments.html" class="nav-link text-white">تجارب</a>
+        <a href="contact.html" class="nav-link text-white">تواصل معنا</a>
+       
+        
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container py-4">
+      <div class="text-center mb-4">
+        <h1><i class="fa-solid fa-flask text-success"></i> قسم الكيمياء</h1>
+        <p class="lead">تعرف على التفاعلات الكيميائية الأساسية، واكتشف كيف تتكون المركبات من العناصر.<br>
+        جرب دمج العناصر وشاهد النتائج مباشرة!</p>
+      </div>
+      <div class="row justify-content-center mb-3">
+        <div class="col-md-8">
+          <div class="alert alert-warning text-center" role="alert">
+            <i class="fa-solid fa-vial"></i> مثال: عند خلط <b>الخل</b> مع <b>بيكربونات الصوديوم</b> ينتج غاز ثاني أكسيد الكربون.
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="d-flex justify-content-center">
+            <img src="images/OIP.webp" alt="تفاعل كيميائي" class="img-fluid rounded shadow border border-3 border-success" style="max-width:350px;">
+          </div>
+        </div>
+      </div>
+      <div class="card mt-4">
+  <div class="card-header bg-primary text-white"><i class="fa-solid fa-flask"></i> تجربة تفاعلية: دمج العناصر</div>
+        <div class="card-body">
+          <div id="elements-interactive" class="mb-3">
+            <div class="row g-2 align-items-center">
+              <div class="col-md-5">
+                <label class="form-label">اختر العنصر الأول:
+                  <select id="element1" class="form-select">
+                    <option value="">-- اختر --</option>
+                    <option value="H">الهيدروجين (H)</option>
+                    <option value="O">الأكسجين (O)</option>
+                    <option value="Na">الصوديوم (Na)</option>
+                    <option value="Cl">الكلور (Cl)</option>
+                    <option value="C">الكربون (C)</option>
+                    <option value="N">النيتروجين (N)</option>
+                  </select>
+                </label>
+              </div>
+              <div class="col-md-5">
+                <label class="form-label">اختر العنصر الثاني:
+                  <select id="element2" class="form-select">
+                    <option value="">-- اختر --</option>
+                    <option value="H">الهيدروجين (H)</option>
+                    <option value="O">الأكسجين (O)</option>
+                    <option value="Na">الصوديوم (Na)</option>
+                    <option value="Cl">الكلور (Cl)</option>
+                    <option value="C">الكربون (C)</option>
+                    <option value="N">النيتروجين (N)</option>
+                  </select>
+                </label>
+              </div>
+              <div class="col-md-2">
+                <button id="mixElementsBtn" class="btn btn-success w-100">دمج العناصر</button>
+              </div>
+            </div>
+            <div id="mixResult" class="mt-3 fs-5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer>
+    <footer class="bg-dark py-3 mt-5">
+      <div class="container d-flex justify-content-center align-items-center">
+        <p class="mb-0 text-white text-center w-100">© 2025 جميع الحقوق محفوظة | محاكي العلوم</p>
+      </div>
+    </footer>
+  </footer>
+
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap JS -->
+ <!---- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>-->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

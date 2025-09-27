@@ -1,0 +1,400 @@
+/* تخصيص لون الفقرة بعد العنوان الرئيسي في الصفحة */
+.hero .lead {
+  color: gray !important;
+}
+/* Grid Layout for Contact Page (Bootstrap-like look) */
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+.col-md-7, .col-md-6 {
+  display: grid;
+  background: whitesmoke;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.09);
+  padding: 2rem 1.2rem;
+}
+.text-center {
+  text-align: center;
+}
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+.mt-4 {
+  margin-top: 1.5rem;
+}
+.lead {
+  color: darkslategray;
+  font-size: 1.1rem;
+}
+.p-4 {
+  padding: 1.5rem;
+}
+.border {
+  border: 1.5px solid lightgray;
+}
+.rounded {
+  border-radius: 12px;
+}
+.bg-light {
+  background: whitesmoke;
+}
+.shadow-sm {
+  box-shadow: 0 1px 8px rgba(60,60,60,0.09);
+}
+.form-label {
+  color: navy;
+  font-weight: 700;
+}
+.form-control {
+  border: 1.5px solid lightgray;
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-size: 1rem;
+  background: white;
+  transition: border 0.2s;
+}
+.form-control:focus {
+  border-color: royalblue;
+  outline: none;
+}
+.btn {
+  background: linear-gradient(90deg, royalblue 60%, navy 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-size: 1.35rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn:hover {
+  background: navy;
+}
+.w-100 {
+  width: 100%;
+}
+.d-flex {
+  display: flex;
+}
+.flex-row {
+  flex-direction: row;
+}
+.gap-3 {
+  gap: 1rem;
+}
+.align-items-center {
+  align-items: center;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.text-primary {
+  color: royalblue !important; /* أزرق ملكي */
+}
+.text-info {
+  color: deepskyblue !important; /* أزرق سماوي */
+}
+.text-danger {
+  color: crimson !important; /* أحمر قرمزي */
+}
+.text-success {
+  color: mediumseagreen !important; /* أخضر بحري متوسط */
+}
+.text-dark {
+  color: darkslategray !important; /* رمادي غامق */
+}
+.fs-3 {
+  font-size: 1.5rem;
+}
+.mt-2 {
+  margin-top: 0.5rem;
+}
+.text-muted {
+  color: lightslategray !important; /* رمادي فاتح مزرق */
+}
+.bg-dark {
+  background: black; /* أسود */
+}
+.py-3 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.mt-5 {
+  margin-top: 2rem;
+}
+.container.d-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mb-0 {
+  margin-bottom: 0;
+}
+.w-100 {
+  width: 100%;
+}
+/* Grid Layout for Contact Page */
+.nav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  justify-items: center;
+  background: midnightblue; /* أزرق كحلي */
+  border-radius: 16px;
+  margin-bottom: 18px;
+  padding: 0.5rem 1.2rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: white; /* أبيض */
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.09);
+  padding: 2.5rem 1.5rem;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    padding: 1.2rem 0.5rem;
+  }
+}
+
+.contact-title {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.contact-title h1 {
+  color: navy; /* أزرق داكن */
+  font-size: 2.1rem;
+  margin-bottom: 0.5rem;
+}
+.contact-title p {
+  color: darkslategray; /* رمادي غامق */
+  font-size: 1.1rem;
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  background: whitesmoke; /* أبيض مدخن */
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 8px rgba(60,60,60,0.09);
+}
+.contact-form label {
+  color: navy; /* أزرق كحلي غامق (بدل #1e3a8a) */
+  font-weight: 500;
+}
+.contact-form input,
+.contact-form textarea {
+  border: 1.5px solid lightsteelblue; /* أزرق رمادي فاتح (بدل #cbd5e1) */
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-size: 1rem;
+  background: white; /* أبيض (بدل #fff) */
+  transition: border 0.2s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: royalblue; /* أزرق ملكي (بدل #2563eb) */
+  outline: none;
+}
+.contact-form button {
+  background: linear-gradient(90deg, royalblue 60%, navy 100%); 
+  /* تدرج من أزرق ملكي إلى كحلي */
+  color: white; /* أبيض */
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-size: 1.08rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.contact-form button:hover {
+  background: navy; /* أزرق كحلي */
+}
+
+.contact-social {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 12px;
+  align-items: center;
+  justify-items: center;
+  background: ghostwhite; /* أبيض رمادي فاتح (بدل #f9fafb) */
+  border-radius: 12px;
+  padding: 1.2rem 0.5rem;
+  margin-top: 1.5rem;
+}
+.contact-social a {
+  display: block;
+  color: royalblue; /* أزرق ملكي (بدل #2563eb) */
+  background: lightsteelblue; /* أزرق رمادي فاتح (بدل #e0e7ef) */
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1.08rem;
+  transition: background 0.2s, color 0.2s;
+}
+.contact-social a:hover {
+  background: royalblue; /* أزرق ملكي */
+  color: white; /* أبيض */
+}
+.contact-social-label {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: lightslategray; /* رمادي أزرق فاتح (بدل #64748b) */
+  font-size: 1rem;
+  margin-top: 0.7rem;
+}
+
+.footer-grid {
+  display: grid;
+  place-items: center;
+  background: black; /* أسود (بدل #111827) */
+  color: white; /* أبيض */
+  padding: 1.2rem 0;
+  border-radius: 0 0 18px 18px;
+  margin-top: 2rem;
+}
+/* تنسيق احترافي لقوائم التنقل */
+nav {
+  background: midnightblue; /* أزرق داكن (بدل #1e293b) */
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.09);
+  margin-bottom: 18px;
+  padding: 0.5rem 1.2rem;
+}
+nav .nav-link {
+  color: white !important; /* أبيض */
+  font-weight: 700;
+  font-size: 1.35rem;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+  padding: 0.4rem 2.2rem;
+  margin: 0 2px;
+  text-decoration: none !important;
+}
+nav .nav-link.active {
+  background: linear-gradient(90deg, royalblue 60%, navy 100%);
+  /* تدرج من أزرق ملكي إلى كحلي */
+  color: white !important; /* أبيض */
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(65,105,225,0.09); 
+  /* ظل بلون أزرق ملكي (بدل rgba(37,99,235,0.09)) */
+}
+nav .nav-link:hover {
+  background: darkslategray; /* رمادي غامق (بدل #334155) */
+  color: lightskyblue !important; /* أزرق سماوي فاتح (بدل #60a5fa) */
+  text-decoration: none !important;
+}
+
+/* Media Queries لتحسين الاستجابة */
+@media (max-width: 768px) {
+  header .logo {
+    font-size: 1.2rem;
+  }
+  nav .d-flex {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+    align-items: flex-start !important;
+  }
+  .hero h1 {
+    font-size: 1.3rem;
+  }
+  .card-title {
+    font-size: 1.1rem;
+  }
+  .card-text {
+    font-size: 0.95rem;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .table th, .table td {
+    font-size: 0.95rem;
+    padding: 0.4rem;
+  }
+  /* Responsive physics cards */
+  .physics-cards-flex {
+    flex-wrap: wrap !important;
+    gap: 16px !important;
+    justify-content: center !important;
+  }
+  .physics-cards-flex .card {
+    min-width: 90vw !important;
+    max-width: 98vw !important;
+    margin: 0 auto 12px auto !important;
+  }
+  /* Responsive experiment cards */
+  .experiment-cards-flex {
+    flex-wrap: wrap !important;
+    gap: 16px !important;
+    justify-content: center !important;
+  }
+  .experiment-cards-flex .card {
+    min-width: 90vw !important;
+    max-width: 98vw !important;
+    margin: 0 auto 12px auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: wheat; /* قمح */
+  direction: rtl;
+  background-color: whitesmoke; /* أبيض مدخن (بدل #f9f9f9) */
+}
+
+header {
+  background-color: navy; /* أزرق كحلي (بدل #1e3a8a) */
+  color: white;
+}
+
+.hero {
+  background: linear-gradient(135deg, navy, black); 
+  /* تدرج من كحلي إلى أسود (بدل #1e3a8a → #212529) */
+  color: white;
+}
+
+footer {
+  background: black; /* أسود (بدل #111827) */
+  color: white;
+}
+
+img {
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13), 0 1.5px 8px rgba(60,60,60,0.09);
+  border: 2.5px solid lightgray; /* رمادي فاتح (بدل #e5e7eb) */
+  transition: transform 0.3s cubic-bezier(.5,1.8,.5,1), box-shadow 0.3s;
+  max-width: 100%;
+  height: auto;
+}
+img:hover {
+  transform: scale(1.045);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18), 0 2px 12px rgba(60,60,60,0.13);
+  border-color: dodgerblue; /* أزرق سماوي قوي (بدل #3b82f6) */
+}
